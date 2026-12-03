@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T17:29:29.792082+00:00",
+  "title": "Design System: Mobile Vista",
+  "extensions": {
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "650px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1100px"
+      },
+      {
+        "name": "wide-min",
+        "value": "1600px"
+      }
+    ],
+    "motion": [
+      {
+        "name": "primary-hover",
+        "value": "background 0.15s",
+        "purpose": "Ink primary action hover."
+      },
+      {
+        "name": "device-image",
+        "value": "transform 0.3s ease-out",
+        "purpose": "Hover scale to 1.04."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "All transitions disabled; smooth scrolling becomes auto."
+      }
+    ],
+    "shadows": [
+      {
+        "name": "comparison-bar",
+        "value": "0 8px 40px #26312225",
+        "purpose": "Floating comparison controls."
+      },
+      {
+        "name": "dialog",
+        "value": "0 25px 80px #0003",
+        "purpose": "Modal detail and comparison surface."
+      }
+    ],
+    "colorMeta": {
+      "paper": {
+        "displayName": "Paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00660 106.52)",
+          "oklch(26.43% 0.00660 106.52)",
+          "oklch(37.86% 0.00660 106.52)",
+          "oklch(49.29% 0.00660 106.52)",
+          "oklch(60.71% 0.00660 106.52)",
+          "oklch(72.14% 0.00660 106.52)",
+          "oklch(83.57% 0.00660 106.52)",
+          "oklch(95.00% 0.00660 106.52)"
+        ]
+      },
+      "ink": {
+        "displayName": "Ink",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.01566 168.93)",
+          "oklch(26.43% 0.01566 168.93)",
+          "oklch(37.86% 0.01566 168.93)",
+          "oklch(49.29% 0.01566 168.93)",
+          "oklch(60.71% 0.01566 168.93)",
+          "oklch(72.14% 0.01566 168.93)",
+          "oklch(83.57% 0.01566 168.93)",
+          "oklch(95.00% 0.01566 168.93)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.01533 159.54)",
+          "oklch(26.43% 0.01533 159.54)",
+          "oklch(37.86% 0.01533 159.54)",
+          "oklch(49.29% 0.01533 159.54)",
+          "oklch(60.71% 0.01533 159.54)",
+          "oklch(72.14% 0.01533 159.54)",
+          "oklch(83.57% 0.01533 159.54)",
+          "oklch(95.00% 0.01533 159.54)"
+        ]
+      },
+      "line": {
+        "displayName": "Line",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.01360 115.86)",
+          "oklch(26.43% 0.01360 115.86)",
+          "oklch(37.86% 0.01360 115.86)",
+          "oklch(49.29% 0.01360 115.86)",
+          "oklch(60.71% 0.01360 115.86)",
+          "oklch(72.14% 0.01360 115.86)",
+          "oklch(83.57% 0.01360 115.86)",
+          "oklch(95.00% 0.01360 115.86)"
+        ]
+      },
+      "accent": {
+        "displayName": "Accent",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.15001 38.06)",
+          "oklch(26.43% 0.15001 38.06)",
+          "oklch(37.86% 0.15001 38.06)",
+          "oklch(49.29% 0.15001 38.06)",
+          "oklch(60.71% 0.15001 38.06)",
+          "oklch(72.14% 0.15001 38.06)",
+          "oklch(83.57% 0.15001 38.06)",
+          "oklch(95.00% 0.15001 38.06)"
+        ]
+      },
+      "sage": {
+        "displayName": "Sage",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15.00% 0.01627 118.13)",
+          "oklch(26.43% 0.01627 118.13)",
+          "oklch(37.86% 0.01627 118.13)",
+          "oklch(49.29% 0.01627 118.13)",
+          "oklch(60.71% 0.01627 118.13)",
+          "oklch(72.14% 0.01627 118.13)",
+          "oklch(83.57% 0.01627 118.13)",
+          "oklch(95.00% 0.01627 118.13)"
+        ]
+      },
+      "photo": {
+        "displayName": "Photo",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00930 106.58)",
+          "oklch(26.43% 0.00930 106.58)",
+          "oklch(37.86% 0.00930 106.58)",
+          "oklch(49.29% 0.00930 106.58)",
+          "oklch(60.71% 0.00930 106.58)",
+          "oklch(72.14% 0.00930 106.58)",
+          "oklch(83.57% 0.00930 106.58)",
+          "oklch(95.00% 0.00930 106.58)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00000 89.88)",
+          "oklch(26.43% 0.00000 89.88)",
+          "oklch(37.86% 0.00000 89.88)",
+          "oklch(49.29% 0.00000 89.88)",
+          "oklch(60.71% 0.00000 89.88)",
+          "oklch(72.14% 0.00000 89.88)",
+          "oklch(83.57% 0.00000 89.88)",
+          "oklch(95.00% 0.00000 89.88)"
+        ]
+      },
+      "primary-hover": {
+        "displayName": "Primary Hover",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.03964 138.31)",
+          "oklch(26.43% 0.03964 138.31)",
+          "oklch(37.86% 0.03964 138.31)",
+          "oklch(49.29% 0.03964 138.31)",
+          "oklch(60.71% 0.03964 138.31)",
+          "oklch(72.14% 0.03964 138.31)",
+          "oklch(83.57% 0.03964 138.31)",
+          "oklch(95.00% 0.03964 138.31)"
+        ]
+      },
+      "selected-compare": {
+        "displayName": "Selected Compare",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.02517 124.28)",
+          "oklch(26.43% 0.02517 124.28)",
+          "oklch(37.86% 0.02517 124.28)",
+          "oklch(49.29% 0.02517 124.28)",
+          "oklch(60.71% 0.02517 124.28)",
+          "oklch(72.14% 0.02517 124.28)",
+          "oklch(83.57% 0.02517 124.28)",
+          "oklch(95.00% 0.02517 124.28)"
+        ]
+      },
+      "saved-fill": {
+        "displayName": "Saved Fill",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.01937 60.18)",
+          "oklch(26.43% 0.01937 60.18)",
+          "oklch(37.86% 0.01937 60.18)",
+          "oklch(49.29% 0.01937 60.18)",
+          "oklch(60.71% 0.01937 60.18)",
+          "oklch(72.14% 0.01937 60.18)",
+          "oklch(83.57% 0.01937 60.18)",
+          "oklch(95.00% 0.01937 60.18)"
+        ]
+      }
+    },
+    "tonalRampNote": "Synthesized OKLCH lightness strips for panel exploration only; these are not implemented palette tokens. DESIGN.md frontmatter retains the source colors."
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled catalog action.",
+      "html": "<button class=\"ds-primary\">Explore the collection \u2197</button>",
+      "css": ".ds-primary{font:12px \"DM Sans\",sans-serif;background:var(--ink,#222c28);color:#fff;padding:13px 18px;border:0;border-radius:5px;cursor:pointer;transition:background .15s}.ds-primary:hover{background:#41513c}.ds-primary:focus-visible{outline:2px solid var(--accent,#b64925);outline-offset:4px}.ds-primary:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined supporting action.",
+      "html": "<button class=\"ds-secondary\">Save device</button>",
+      "css": ".ds-secondary{font:12px \"DM Sans\",sans-serif;background:none;color:var(--ink,#222c28);border:1px solid #c8cfbd;padding:12px 15px;border-radius:5px;cursor:pointer}.ds-secondary:focus-visible{outline:2px solid var(--accent,#b64925);outline-offset:4px}"
+    },
+    {
+      "name": "Catalog search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Light search field with a visible border.",
+      "html": "<label class=\"ds-search\"><input aria-label=\"Search devices\" placeholder=\"Search devices\"></label>",
+      "css": ".ds-search{display:flex;padding:11px 13px;background:#fff;border:1px solid #d9ddd0;border-radius:6px}.ds-search input{font:11px \"DM Sans\",sans-serif;border:0;background:none;color:var(--ink,#222c28);width:100%;min-width:0}.ds-search input::placeholder{color:var(--muted,#626c66)}.ds-search input:focus-visible{outline:2px solid var(--accent,#b64925);outline-offset:4px}"
+    },
+    {
+      "name": "Compare selection",
+      "kind": "chip",
+      "refersTo": "compare-selected",
+      "description": "Selected device comparison control.",
+      "html": "<button class=\"ds-compare\" aria-pressed=\"true\">Added to compare</button>",
+      "css": ".ds-compare{font:10px \"DM Sans\",sans-serif;background:#dfe6d4;color:var(--ink,#222c28);border:1px solid #d1d8c8;padding:6px 8px;border-radius:4px;cursor:pointer}.ds-compare:focus-visible{outline:2px solid var(--accent,#b64925);outline-offset:4px}"
+    },
+    {
+      "name": "Catalog navigation",
+      "kind": "nav",
+      "description": "Ink underline identifies the active destination.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><button class=\"ds-active\">Discover</button><button>Saved</button></nav>",
+      "css": ".ds-nav{display:flex;gap:28px;height:70px}.ds-nav button{position:relative;background:none;border:0;padding:0 3px;font:13px \"DM Sans\",sans-serif;color:var(--muted,#626c66);cursor:pointer}.ds-nav .ds-active{color:var(--ink,#222c28);font-weight:600}.ds-active:after{content:\"\";position:absolute;height:2px;bottom:0;left:0;right:0;background:var(--ink,#222c28)}.ds-nav button:focus-visible{outline:2px solid var(--accent,#b64925);outline-offset:4px}"
+    },
+    {
+      "name": "Missing image surface",
+      "kind": "card",
+      "description": "Actual missing-image presentation; no fabricated product photography.",
+      "html": "<div class=\"ds-missing\"><span>Image unavailable</span></div>",
+      "css": ".ds-missing{display:flex;min-height:150px;align-items:center;justify-content:center;background:#e3e6db;color:#6a7566;font:11px \"DM Sans\",sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A warm, precise product collection",
+    "overview": "Off-white paper, green-black ink and a sage photographic hero frame a dense sample-device collection. Clay adds emphasis to small marks, focus and saved states. This documents the implemented public catalog in `Frontend/src/vista/Vista.jsx` and `vista.css`; existing Ant Design authenticated management screens sit outside this design system. It is a code-led record, not a seed or final review verdict.",
+    "keyCharacteristics": [
+      "Warm paper with restrained sage surfaces.",
+      "Precise, compact catalog controls.",
+      "Bounded comparison with explicit sample-data context."
+    ],
+    "rules": [],
+    "dos": [
+      "**Do** preserve paper, sage and ink hierarchy with flat image-led catalog cards.",
+      "**Do** keep sample pricing, original image context and missing-data states visible.",
+      "**Do** preserve keyboard focus, modal focus return and the three-device comparison limit."
+    ],
+    "donts": [
+      "**Don't** present sample records as current retail inventory or imply checkout.",
+      "**Don't** apply this public-catalog system to legacy management screens without an explicit redesign.",
+      "**Don't** imply source images verify current product appearance; consult `docs/asset-provenance.json`."
+    ]
+  }
+}
