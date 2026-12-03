@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { BrowserRouter as Router } from "react-router-dom";
 import "@testing-library/jest-dom";
-import App from "../App";
+import App from "../LegacyApp";
 import { act } from "react-dom/test-utils";
 
 Object.defineProperty(window, "matchMedia", {

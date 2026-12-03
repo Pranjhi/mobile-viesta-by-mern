@@ -1,0 +1,827 @@
+[
+  {
+    "brand": "Samsung",
+    "modelNumber": "Galaxy S21",
+    "price": 999.99,
+    "color": "Phantom Gray",
+    "specifications": {
+      "display": "6.2 inches Super AMOLED",
+      "camera": "Triple 12 MP, 64 MP, 12 MP",
+      "processor": "Exynos 2100",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-01-14T00:00:00.000Z",
+    "batteryCapacity": "4000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 171,
+    "operatingSystem": "Android 11",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Wireless Charging", "5G Connectivity"],
+    "accessories": [
+      {
+        "name": "Wireless Charger",
+        "type": "Charging",
+        "price": 49.99
+      },
+      {
+        "name": "Protective Case",
+        "type": "Case",
+        "price": 29.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-01-14T00:00:00.000Z",
+      "type": "Manufacturer Warranty"
+    },
+    "image": "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "_id": "sample-1"
+  },
+  {
+    "brand": "Apple",
+    "modelNumber": "iPhone 13 Pro",
+    "price": 1199.99,
+    "color": "Graphite",
+    "specifications": {
+      "display": "6.1 inches Super Retina XDR",
+      "camera": "Triple 12 MP, 12 MP, 12 MP",
+      "processor": "A15 Bionic",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-09-14T00:00:00.000Z",
+    "batteryCapacity": "3095 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 189,
+    "operatingSystem": "iOS 15",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Face ID", "MagSafe Technology"],
+    "accessories": [
+      {
+        "name": "MagSafe Charger",
+        "type": "Charging",
+        "price": 39.99
+      },
+      {
+        "name": "Leather Case",
+        "type": "Case",
+        "price": 69.99
+      },
+      {
+        "name": "AirPods Pro",
+        "type": "Earbuds",
+        "price": 249.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-09-14T00:00:00.000Z",
+      "type": "AppleCare+"
+    },
+    "image": "https://www.apple.com/newsroom/images/product/iphone/standard/Apple_iPhone-13-Pro_Colors_09142021_big.jpg.slideshow-xlarge_2x.jpg",
+    "_id": "sample-2"
+  },
+  {
+    "brand": "Google",
+    "modelNumber": "Pixel 6",
+    "price": 799.99,
+    "color": "Sorta Sage",
+    "specifications": {
+      "display": "6.4 inches AMOLED",
+      "camera": "Dual 50 MP, 12 MP",
+      "processor": "Tensor",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-10-19T00:00:00.000Z",
+    "batteryCapacity": "4600 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 207,
+    "operatingSystem": "Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Night Sight", "Fast Charging"],
+    "accessories": [
+      {
+        "name": "Pixel Stand",
+        "type": "Charging",
+        "price": 59.99
+      },
+      {
+        "name": "Fabric Case",
+        "type": "Case",
+        "price": 39.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-10-19T00:00:00.000Z",
+      "type": "Limited Warranty"
+    },
+    "image": "https://assets.mspimages.in/gear/Google%20Pixel%203a%20Review%2009.jpg",
+    "_id": "sample-3"
+  },
+  {
+    "brand": "OnePlus",
+    "modelNumber": "9 Pro",
+    "price": 899.99,
+    "color": "Morning Mist",
+    "specifications": {
+      "display": "6.7 inches Fluid AMOLED",
+      "camera": "Quad 48 MP, 50 MP, 8 MP, 2 MP",
+      "processor": "Snapdragon 888",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-03-23T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 197,
+    "operatingSystem": "OxygenOS 11",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Warp Charge 65T", "5G Connectivity"],
+    "accessories": [
+      {
+        "name": "Warp Charge 65T Charger",
+        "type": "Charging",
+        "price": 49.99
+      },
+      {
+        "name": "Sandstone Bumper Case",
+        "type": "Case",
+        "price": 29.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-03-23T00:00:00.000Z",
+      "type": "Manufacturer Warranty"
+    },
+    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202103/oneplus-9pro-5g-ishan-leak_1200x768.jpeg",
+    "_id": "sample-4"
+  },
+  {
+    "brand": "Xiaomi",
+    "modelNumber": "Mi 11",
+    "price": 699.99,
+    "color": "Midnight Gray",
+    "specifications": {
+      "display": "6.81 inches AMOLED",
+      "camera": "Triple 108 MP, 13 MP, 5 MP",
+      "processor": "Snapdragon 888",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-02-15T00:00:00.000Z",
+    "batteryCapacity": "4600 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 196,
+    "operatingSystem": "MIUI 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Harman Kardon-tuned speakers", "Fast Charging"],
+    "accessories": [
+      {
+        "name": "Mi Wireless Charger",
+        "type": "Charging",
+        "price": 39.99
+      },
+      {
+        "name": "Leather Flip Case",
+        "type": "Case",
+        "price": 19.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-02-15T00:00:00.000Z",
+      "type": "Xiaomi Warranty"
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-mi11-ultra-5g-k1-1.jpg",
+    "_id": "sample-5"
+  },
+  {
+    "brand": "Sony",
+    "modelNumber": "Xperia 1 III",
+    "price": 1099.99,
+    "color": "Frosted Black",
+    "specifications": {
+      "display": "6.5 inches 4K HDR OLED",
+      "camera": "Triple 12 MP, 12 MP, 12 MP",
+      "processor": "Snapdragon 888",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-07-15T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 186,
+    "operatingSystem": "Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["CinemaWide display", "Wireless Charging"],
+    "accessories": [
+      {
+        "name": "Sony Wireless Charger",
+        "type": "Charging",
+        "price": 59.99
+      },
+      {
+        "name": "Xperia Protective Cover",
+        "type": "Case",
+        "price": 34.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-07-15T00:00:00.000Z",
+      "type": "Sony Warranty"
+    },
+    "image": "https://assets.newatlas.com/dims4/default/07524bc/2147483647/strip/true/crop/1600x1067+0+0/resize/1600x1067!/quality/90/?url=http%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2F4d%2F4a%2F5acac4fd4c6a887fdeca93db5edf%2F00-sony.jpg",
+    "_id": "sample-6"
+  },
+  {
+    "brand": "LG",
+    "modelNumber": "Velvet",
+    "price": 799.99,
+    "color": "Aurora White",
+    "specifications": {
+      "display": "6.8 inches P-OLED",
+      "camera": "Triple 48 MP, 8 MP, 5 MP",
+      "processor": "Snapdragon 765G",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-05-28T00:00:00.000Z",
+    "batteryCapacity": "4300 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 180,
+    "operatingSystem": "Android 11",
+    "isWaterResistant": true,
+    "additionalFeatures": ["LG 3D Sound Engine", "Dual Screen support"],
+    "accessories": [
+      {
+        "name": "Dual Screen Case",
+        "type": "Case",
+        "price": 79.99
+      },
+      {
+        "name": "LG Tone Free Earbuds",
+        "type": "Earbuds",
+        "price": 129.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-05-28T00:00:00.000Z",
+      "type": "LG Warranty"
+    },
+    "image": "https://i.gadgets360cdn.com/large/LG_velvet_price_revealed_1588774517195.jpg",
+    "_id": "sample-7"
+  },
+  {
+    "brand": "Motorola",
+    "modelNumber": "Edge 20 Pro",
+    "price": 899.99,
+    "color": "Cosmic Black",
+    "specifications": {
+      "display": "6.7 inches AMOLED",
+      "camera": "Triple 108 MP, 16 MP, 8 MP",
+      "processor": "Snapdragon 870",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-06-30T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 190,
+    "operatingSystem": "Android 11",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Motorola TurboPower", "Ready For platform"],
+    "accessories": [
+      {
+        "name": "TurboPower Charger",
+        "type": "Charging",
+        "price": 29.99
+      },
+      {
+        "name": "Protective Bumper Case",
+        "type": "Case",
+        "price": 19.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-06-30T00:00:00.000Z",
+      "type": "Motorola Warranty"
+    },
+    "image": "https://i.gadgets360cdn.com/large/motorola_edge_20_pro_flipkart_microsite_1633006669330.jpg",
+    "_id": "sample-8"
+  },
+  {
+    "brand": "ASUS",
+    "modelNumber": "ROG Phone 6",
+    "price": 1299.99,
+    "color": "Phantom Black",
+    "specifications": {
+      "display": "6.78 inches AMOLED",
+      "camera": "Quad 64 MP, 12 MP, 8 MP, TOF 3D",
+      "processor": "Snapdragon 898",
+      "storage": "512 GB"
+    },
+    "releaseDate": "2022-08-25T00:00:00.000Z",
+    "batteryCapacity": "6000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 240,
+    "operatingSystem": "ROG UI based on Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["AirTrigger 6", "600Hz touch sampling rate"],
+    "accessories": [
+      {
+        "name": "ROG Kunai 3 Gamepad",
+        "type": "Accessory",
+        "price": 99.99
+      },
+      {
+        "name": "ROG Lighting Armor Case",
+        "type": "Case",
+        "price": 49.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-08-25T00:00:00.000Z",
+      "type": "ASUS Warranty"
+    },
+    "image": "https://static.toiimg.com/thumb/msid-92681163,width-1280,height-720,resizemode-4/92681163.jpg",
+    "_id": "sample-9"
+  },
+  {
+    "brand": "Samsung",
+    "modelNumber": "Galaxy Z Fold 4",
+    "price": 1799.99,
+    "color": "Mystic Bronze",
+    "specifications": {
+      "display": "7.6 inches Dynamic AMOLED 2X",
+      "camera": "Triple 108 MP, 12 MP, 10 MP",
+      "processor": "Exynos 2200",
+      "storage": "512 GB"
+    },
+    "releaseDate": "2022-11-10T00:00:00.000Z",
+    "batteryCapacity": "4400 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 279,
+    "operatingSystem": "Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["Foldable Display", "S Pen support"],
+    "accessories": [
+      {
+        "name": "Samsung S Pen Pro",
+        "type": "Stylus",
+        "price": 99.99
+      },
+      {
+        "name": "Leather Cover with S Pen Holder",
+        "type": "Case",
+        "price": 79.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-11-10T00:00:00.000Z",
+      "type": "Samsung Care+"
+    },
+    "image": "https://images.samsung.com/in/smartphones/galaxy-z-fold4/images/galaxy-z-fold4_highlights_kv.jpg",
+    "_id": "sample-10"
+  },
+  {
+    "brand": "Apple",
+    "modelNumber": "iPhone SE (2022)",
+    "price": 499.99,
+    "color": "Product(RED)",
+    "specifications": {
+      "display": "4.7 inches Retina HD",
+      "camera": "Single 12 MP",
+      "processor": "A15 Bionic",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-04-15T00:00:00.000Z",
+    "batteryCapacity": "1821 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 148,
+    "operatingSystem": "iOS 15",
+    "isWaterResistant": false,
+    "additionalFeatures": ["Touch ID", "Compact Design"],
+    "accessories": [
+      {
+        "name": "Clear Case",
+        "type": "Case",
+        "price": 29.99
+      },
+      {
+        "name": "Apple EarPods",
+        "type": "Earbuds",
+        "price": 39.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-04-15T00:00:00.000Z",
+      "type": "AppleCare+"
+    },
+    "image": "https://www.digitaltrends.com/wp-content/uploads/2022/08/iPhone-SE-2022-Back.jpg?fit=3000%2C2000&p=1",
+    "_id": "sample-11"
+  },
+  {
+    "brand": "Google",
+    "modelNumber": "Pixel 6 Pro",
+    "price": 999.99,
+    "color": "Cloud White",
+    "specifications": {
+      "display": "6.71 inches LTPO OLED",
+      "camera": "Triple 50 MP, 48 MP, 12 MP",
+      "processor": "Tensor",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-11-05T00:00:00.000Z",
+    "batteryCapacity": "5000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 215,
+    "operatingSystem": "Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["120Hz refresh rate", "Astrophotography mode"],
+    "accessories": [
+      {
+        "name": "Pixel Buds Pro",
+        "type": "Earbuds",
+        "price": 179.99
+      },
+      {
+        "name": "Fabric Wallet Case",
+        "type": "Case",
+        "price": 49.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-11-05T00:00:00.000Z",
+      "type": "Limited Warranty"
+    },
+    "image": "https://i.gadgets360cdn.com/large/Pixel_6_official_reveal_1627969648077.jpg",
+    "_id": "sample-12"
+  },
+  {
+    "brand": "OnePlus",
+    "modelNumber": "Nord 3",
+    "price": 599.99,
+    "color": "Arctic Blue",
+    "specifications": {
+      "display": "6.43 inches Fluid AMOLED",
+      "camera": "Quad 64 MP, 8 MP, 5 MP, 2 MP",
+      "processor": "MediaTek Dimensity 1200",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-07-20T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 180,
+    "operatingSystem": "OxygenOS 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["90Hz refresh rate", "NFC"],
+    "accessories": [
+      {
+        "name": "Warp Charge 50T Charger",
+        "type": "Charging",
+        "price": 39.99
+      },
+      {
+        "name": "Sandstone Bumper Case",
+        "type": "Case",
+        "price": 29.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-07-20T00:00:00.000Z",
+      "type": "Manufacturer Warranty"
+    },
+    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/device/1683298059Nord-3-specs-800x800_one_to_one.jpg?VersionId=T4K.QmKfmxIo_ZLxxWvyLNjZ9f8a7zaD",
+    "_id": "sample-13"
+  },
+  {
+    "brand": "Xiaomi",
+    "modelNumber": "Redmi Note 11 Pro",
+    "price": 349.99,
+    "color": "Glacier Blue",
+    "specifications": {
+      "display": "6.67 inches Super AMOLED",
+      "camera": "Quad 108 MP, 8 MP, 2 MP, 2 MP",
+      "processor": "MediaTek Dimensity 920",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-08-10T00:00:00.000Z",
+    "batteryCapacity": "5000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 198,
+    "operatingSystem": "MIUI 13",
+    "isWaterResistant": false,
+    "additionalFeatures": ["120Hz refresh rate", "IR blaster"],
+    "accessories": [
+      {
+        "name": "Xiaomi 33W Fast Charger",
+        "type": "Charging",
+        "price": 19.99
+      },
+      {
+        "name": "Transparent Silicone Case",
+        "type": "Case",
+        "price": 12.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-08-10T00:00:00.000Z",
+      "type": "Xiaomi Warranty"
+    },
+    "image": "https://www.notebookcheck.net/uploads/tx_nbc2/XiaomiRedmiNote11Pro.JPG",
+    "_id": "sample-14"
+  },
+  {
+    "brand": "Sony",
+    "modelNumber": "Xperia 5 III",
+    "price": 1099.99,
+    "color": "Green",
+    "specifications": {
+      "display": "6.1 inches OLED",
+      "camera": "Triple 12 MP, 12 MP, 12 MP",
+      "processor": "Snapdragon 888",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-06-25T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 169,
+    "operatingSystem": "Android 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["120Hz refresh rate", "Stereo speakers"],
+    "accessories": [
+      {
+        "name": "Sony Style Cover with Stand",
+        "type": "Case",
+        "price": 49.99
+      },
+      {
+        "name": "Sony WH-1000XM4 Headphones",
+        "type": "Headphones",
+        "price": 299.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-06-25T00:00:00.000Z",
+      "type": "Sony Warranty"
+    },
+    "image": "https://img1.cgtrader.com/items/3108318/524c57133d/large/sony-xperia-5-iii-all-colors-3d-model-max-obj-3ds-fbx-c4d-lwo.jpg",
+    "_id": "sample-15"
+  },
+  {
+    "brand": "LG",
+    "modelNumber": "Wing 2",
+    "price": 899.99,
+    "color": "Aurora Gray",
+    "specifications": {
+      "display": "6.8 inches P-OLED",
+      "camera": "Triple 64 MP, 12 MP, 13 MP",
+      "processor": "Snapdragon 870",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-09-30T00:00:00.000Z",
+    "batteryCapacity": "4000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 260,
+    "operatingSystem": "LG UX",
+    "isWaterResistant": false,
+    "additionalFeatures": ["Swivel Design", "LG 3D Sound Engine"],
+    "accessories": [
+      {
+        "name": "LG Tone Free FN7 Earbuds",
+        "type": "Earbuds",
+        "price": 149.99
+      },
+      {
+        "name": "Dual Screen Case",
+        "type": "Case",
+        "price": 79.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-09-30T00:00:00.000Z",
+      "type": "LG Warranty"
+    },
+    "image": "https://i.gadgets360cdn.com/large/lg_wing_image_1603868939569.jpg",
+    "_id": "sample-16"
+  },
+  {
+    "brand": "Motorola",
+    "modelNumber": "Moto G Stylus (2022)",
+    "price": 299.99,
+    "color": "Aurora Black",
+    "specifications": {
+      "display": "6.8 inches IPS LCD",
+      "camera": "Quad 50 MP, 8 MP, 2 MP, 2 MP",
+      "processor": "Snapdragon 678",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2022-05-15T00:00:00.000Z",
+    "batteryCapacity": "5000 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 213,
+    "operatingSystem": "Android 11",
+    "isWaterResistant": false,
+    "additionalFeatures": ["Built-in Stylus", "Moto Actions"],
+    "accessories": [
+      {
+        "name": "Motorola Folio Case",
+        "type": "Case",
+        "price": 19.99
+      },
+      {
+        "name": "Motorola TurboPower 30 Charger",
+        "type": "Charging",
+        "price": 24.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-05-15T00:00:00.000Z",
+      "type": "Motorola Warranty"
+    },
+    "image": "https://www.cnet.com/a/img/resize/28001581bb2957cf1d385871dde8f9dfb9c3a138/hub/2022/02/03/abdbc691-2145-431c-8c8f-55d2ae5fa87b/moto-g-stylus-2022-promo-image.jpg?auto=webp&fit=crop&height=675&width=1200",
+    "_id": "sample-17"
+  },
+  {
+    "brand": "Apple",
+    "modelNumber": "iPhone 14",
+    "price": 1299.99,
+    "color": "Pacific Blue",
+    "specifications": {
+      "display": "6.5 inches Super Retina XDR ProMotion",
+      "camera": "Quad 12 MP, 12 MP, 12 MP, TOF 3D",
+      "processor": "A16 Bionic",
+      "storage": "512 GB"
+    },
+    "releaseDate": "2023-10-01T00:00:00.000Z",
+    "batteryCapacity": "3500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 195,
+    "operatingSystem": "iOS 16",
+    "isWaterResistant": true,
+    "additionalFeatures": ["120Hz ProMotion display", "LiDAR Scanner"],
+    "accessories": [
+      {
+        "name": "MagSafe Duo Charger",
+        "type": "Charging",
+        "price": 99.99
+      },
+      {
+        "name": "Leather Folio Case",
+        "type": "Case",
+        "price": 79.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2024-10-01T00:00:00.000Z",
+      "type": "AppleCare+"
+    },
+    "image": "data:image/jpeg;base64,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",
+    "_id": "sample-18"
+  },
+  {
+    "brand": "OnePlus",
+    "modelNumber": "9T",
+    "price": 749.99,
+    "color": "Lunar Silver",
+    "specifications": {
+      "display": "6.55 inches Fluid AMOLED",
+      "camera": "Triple 108 MP, 16 MP, 8 MP",
+      "processor": "Snapdragon 870",
+      "storage": "256 GB"
+    },
+    "releaseDate": "2022-12-15T00:00:00.000Z",
+    "batteryCapacity": "4700 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 188,
+    "operatingSystem": "OxygenOS 12",
+    "isWaterResistant": true,
+    "additionalFeatures": ["90Hz refresh rate", "Fast Charging"],
+    "accessories": [
+      {
+        "name": "Warp Charge 65T Charger",
+        "type": "Charging",
+        "price": 49.99
+      },
+      {
+        "name": "Sandstone Bumper Case",
+        "type": "Case",
+        "price": 29.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2023-12-15T00:00:00.000Z",
+      "type": "Manufacturer Warranty"
+    },
+    "image": "https://images.indianexpress.com/2021/09/OnePlus-9-series.jpg",
+    "_id": "sample-19"
+  },
+  {
+    "brand": "Samsung",
+    "modelNumber": "Galaxy A53",
+    "price": 499.99,
+    "color": "Awesome Blue",
+    "specifications": {
+      "display": "6.5 inches Super AMOLED",
+      "camera": "Quad 64 MP, 12 MP, 5 MP, 5 MP",
+      "processor": "Exynos 1280",
+      "storage": "128 GB"
+    },
+    "releaseDate": "2023-03-01T00:00:00.000Z",
+    "batteryCapacity": "4500 mAh",
+    "connectivity": {
+      "wifi": true,
+      "bluetooth": true,
+      "cellular": true
+    },
+    "weight": 173,
+    "operatingSystem": "Android 13",
+    "isWaterResistant": false,
+    "additionalFeatures": ["90Hz refresh rate", "Macro lens"],
+    "accessories": [
+      {
+        "name": "Samsung Clear View Cover",
+        "type": "Case",
+        "price": 39.99
+      },
+      {
+        "name": "Samsung Wireless Charger Duo",
+        "type": "Charging",
+        "price": 59.99
+      }
+    ],
+    "warranty": {
+      "validUntil": "2024-03-01T00:00:00.000Z",
+      "type": "Samsung Care+"
+    },
+    "image": "https://cdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a53-5g-1.jpg",
+    "_id": "sample-20"
+  }
+]
