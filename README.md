@@ -47,11 +47,14 @@ cd Backend
 HUSKY=0 npm ci --legacy-peer-deps
 ```
 
-Create an ignored `Backend/.env` with `MONGO_URL=mongodb://127.0.0.1:27019/mobile_vista_local`, `PORT=3001`, and locally generated `SECRET_KEY` and `JWT_TOKEN` values. Then:
+Copy the tracked local template to an ignored environment file, then start the server from `Backend` so `dotenv` finds it:
 
 ```bash
+cp .env.example .env
 npx ts-node --transpile-only src/index.ts
 ```
+
+The template uses `MONGO_URL=mongodb://127.0.0.1:27019/mobile_vista_local` and `PORT=3001`. See [the backend setup notes](Backend/README.md) for what each configuration field actually controls. The legacy `SECRET_KEY` and `JWT_TOKEN` fields are loaded but do not currently control token signing or verification; setting them does not repair authentication.
 
 The original server seeds the sample collection and exposes `GET /api/mobiles?page=1&limit=100`. Startup was verified against the isolated local MongoDB, returning all 20 records. This is a runtime smoke test, not a backend type-check or full authentication audit.
 
