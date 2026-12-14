@@ -47,3 +47,21 @@ curl 'http://127.0.0.1:3001/api/mobiles?page=1&limit=100'
 ```
 
 Legacy management flows still have the limitations listed in the root README, including hard-coded bulk-upload addresses. This setup documentation does not change those flows or their authentication behavior.
+
+## Troubleshoot local startup
+
+The API connects to MongoDB and seeds sample data before it starts listening. If the terminal reports `DATABASE CONNECTION FAILED`, fix the database connection first; restarting the frontend will not resolve it.
+
+Inspect the development container without removing it or its data:
+
+```bash
+docker ps -a --filter name=mobile-vista-mongo
+docker logs --tail 50 mobile-vista-mongo
+docker port mobile-vista-mongo 27017/tcp
+```
+
+For the setup above, the published database address should be `127.0.0.1:27019`. If the container is stopped, run `docker start mobile-vista-mongo`. If it does not exist, use the `docker run` command in the setup section. Confirm that `Backend/.env` uses the same host port in `MONGO_URL` and that you launched the API from `Backend`. Edit an existing `.env` rather than copying the template over your local settings.
+
+If the API reports `EADDRINUSE`, its configured `PORT` is already occupied. Stop the conflicting development process, or choose an unused port in `Backend/.env` and use the same port in `Frontend/.env.local`'s `REACT_APP_BASE_URL`. Restart both development servers after changing their environment files.
+
+Before debugging the frontend, run the catalog `curl` command above against your configured API port. A connection failure means the API is not reachable at that address. If it returns the catalog but the frontend still shows sample data, check `REACT_APP_BASE_URL` and restart the frontend so it reloads the value.
