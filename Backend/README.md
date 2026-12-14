@@ -1,114 +1,49 @@
-# backend-training
-# Node.js LTS Installation Guide
+# Mobile Vista backend — local development
 
-This guide provides step-by-step instructions to set up the stable LTS version of Node.js on a Debian-based system. Follow the instructions below to install Node.js and npm.
+The Express/TypeScript API is started by `src/index.ts`. The root `index.js` is an older math exercise, not the API entry point. Use the repository root [README](../README.md) for the frontend and sample-catalog setup.
 
-## Prerequisites
+## Start with an isolated database
 
-Make sure you have sudo privileges on your system.
+From the repository root, start a development MongoDB instance, then enter the backend directory:
 
-1. Update Package list
-
-```
-sudo apt update
-```
-
-2. Install curl
-
-```
-sudo apt install curl
+```bash
+docker run -d --name mobile-vista-mongo -p 127.0.0.1:27019:27017 mongo:7
+cd Backend
+HUSKY=0 npm ci --legacy-peer-deps
+cp .env.example .env
+npx ts-node --transpile-only src/index.ts
 ```
 
-3. Setup LTS version of Node.js
+If that named container already exists, use `docker start mobile-vista-mongo` instead of creating it again. Startup seeds sample countries, users and devices, so use a separate development database rather than an existing data set. `--transpile-only` runs the legacy source without claiming that the existing backend passes a TypeScript build.
 
-```
-curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
-sudo apt install nodejs
-```
+Run the command from `Backend`: `src/config.ts` calls `dotenv.config()` with the default working-directory lookup. The server reads `Backend/.env`; it does not automatically load the frontend's `.env.local`. Existing shell environment values take precedence over this file.
 
-4. Verify Installation
+## Configuration
 
-```
-node -v
-npm -v
-```
+| Variable | Current behavior |
+| --- | --- |
+| `MONGO_URL` | MongoDB connection URI. The example uses a local database on port 27019. An empty value cannot establish the required database connection. |
+| `PORT` | Express listening port; defaults to `3001` when absent. |
+| `JWT_TOKEN`, `SECRET_KEY` | Loaded into the configuration object, but current token signing and verification use hard-coded legacy values instead. Setting these variables does not change those paths. |
+| `HOST` | Loaded but not passed to `app.listen()`. It does not restrict the server's bind address. |
+| `NAME`, `VALUE` | Loaded as custom-header fields; the current server does not consume them. |
 
-# Project Setup
+The template deliberately leaves unused fields empty and contains no credentials. Keep your `.env` local; Git ignores it while allowing `.env.example`. The backend remains a local legacy project, not a production-hardened authentication service. No backend deployment is configured by these instructions.
 
-1. Cloned the repository with:
+## Connect the frontend
 
-```
-git clone https://github.com/pranjhi-successive/backend-training.git
-```
+Create an ignored `Frontend/.env.local` containing:
 
-2. Generated this README.md file in the repository explaining all steps.
-
-3. Created file named 'different-architecture.md' to explain various architectural types.
-
-4. Created a file named 'client-server.md' to explain the client-server architecture.
-
-5. Install nodemon globally:
-
-```
-npm install -g nodemon
+```dotenv
+REACT_APP_BASE_URL=http://127.0.0.1:3001
 ```
 
-6. Created a folder named 'lib.'
+Restart the frontend after changing it. The public Vercel sample catalog intentionally leaves this variable unset; do not copy backend environment variables into the frontend.
 
-7. Inside the 'lib' folder, created a file named 'math.js' and include operations such as add, sub, mult, div.
+With the local API running, inspect the sample catalog with:
 
-8. Exported all these operations.
-
-9. In the project's root directory, created an 'index.js' file.
-
-10. Run the application using nodemon;
-
-```
-nodemon index.js
+```bash
+curl 'http://127.0.0.1:3001/api/mobiles?page=1&limit=100'
 ```
 
-11. Reviewed the generated 'Maths Operation Result.xlsx' file for the computed values.
-
-
-
-### Setting up Express
-
-1. Install the latest stable version of Express using npm:
-
-    ```bash
-    npm install express
-    ```
-
-2. Set up and configure the `cookie-parser` dependency:
-
-    ```bash
-    npm install cookie-parser
-    ```
-
-### Setting up Postman
-
-1. Open a terminal.
-
-2. Add the Postman repository:
-
-    ```bash
-    sudo sh -c 'echo "deb https://dl.pstmn.io/download/latest/linux64" > /etc/apt/sources.list.d/postman.list'
-    ```
-
-3. Import the Postman GPG Key:
-
-    ```bash
-    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 379CE192D401AB61
-    ```
-
-4. Update the package list:
-
-    ```bash
-    sudo apt-get update
-    ```
-
-5. Install Postman:
-
-    ```bash
-    sudo apt-get install postman
-    ```
+Legacy management flows still have the limitations listed in the root README, including hard-coded bulk-upload addresses. This setup documentation does not change those flows or their authentication behavior.
